@@ -230,13 +230,13 @@
 
         <polygon
             points="398.16,248.24 399.29,229.28 417.54,231.45 414.19,250.15"
-            fill="#9be9a8"
+            fill="var(--empty)"
             class="contribution-cell"
             opacity="0">
 
             <title>
                 08 Dec 2025:
-                contribution level 1
+                contribution level 0
             </title>
 
             <animate
@@ -2099,13 +2099,13 @@
 
         <polygon
             points="636.52,369.61 655.48,368.43 656.00,385.81 637.00,385.75"
-            fill="#30a14e"
+            fill="#40c463"
             class="contribution-cell"
             opacity="0">
 
             <title>
                 07 Mar 2026:
-                contribution level 3
+                contribution level 2
             </title>
 
             <animate
@@ -3779,13 +3779,13 @@
 
         <polygon
             points="426.03,539.86 430.34,558.37 412.55,561.57 410.15,542.72"
-            fill="#9be9a8"
+            fill="var(--empty)"
             class="contribution-cell"
             opacity="0">
 
             <title>
                 26 May 2026:
-                contribution level 1
+                contribution level 0
             </title>
 
             <animate
@@ -3800,13 +3800,13 @@
 
         <polygon
             points="429.93,561.54 434.12,580.07 416.56,583.23 414.04,564.40"
-            fill="#9be9a8"
+            fill="var(--empty)"
             class="contribution-cell"
             opacity="0">
 
             <title>
                 27 May 2026:
-                contribution level 1
+                contribution level 0
             </title>
 
             <animate
@@ -5375,13 +5375,13 @@
 
         <polygon
             points="270.00,451.10 253.36,460.27 245.46,443.68 263.06,436.53"
-            fill="#9be9a8"
+            fill="var(--empty)"
             class="contribution-cell"
             opacity="0">
 
             <title>
                 10 Aug 2026:
-                contribution level 1
+                contribution level 0
             </title>
 
             <animate
@@ -5543,13 +5543,13 @@
 
         <polygon
             points="242.15,443.50 224.49,450.49 218.70,433.37 236.98,428.21"
-            fill="#9be9a8"
+            fill="var(--empty)"
             class="contribution-cell"
             opacity="0">
 
             <title>
                 18 Aug 2026:
-                contribution level 1
+                contribution level 0
             </title>
 
             <animate
@@ -6404,13 +6404,13 @@
 
         <polygon
             points="260.23,341.08 242.23,334.99 249.14,317.96 266.30,326.12"
-            fill="#9be9a8"
+            fill="var(--empty)"
             class="contribution-cell"
             opacity="0">
 
             <title>
                 28 Sep 2026:
-                contribution level 1
+                contribution level 0
             </title>
 
             <animate
@@ -7769,13 +7769,13 @@
 
         <polygon
             points="360.60,206.40 357.51,187.66 375.23,185.55 376.63,204.49"
-            fill="var(--empty)"
+            fill="#9be9a8"
             class="contribution-cell"
             opacity="0">
 
             <title>
                 02 Dec 2026:
-                contribution level 0
+                contribution level 1
             </title>
 
             <animate
@@ -7783,6 +7783,27 @@
                 from="0"
                 to="1"
                 begin="0.734s"
+                dur="0.35s"
+                fill="freeze"/>
+        </polygon>
+        
+
+        <polygon
+            points="357.99,184.54 355.00,165.78 372.53,163.69 374.03,182.63"
+            fill="var(--empty)"
+            class="contribution-cell"
+            opacity="0">
+
+            <title>
+                03 Dec 2026:
+                contribution level 0
+            </title>
+
+            <animate
+                attributeName="opacity"
+                from="0"
+                to="1"
+                begin="0.736s"
                 dur="0.35s"
                 fill="freeze"/>
         </polygon>
@@ -7989,7 +8010,7 @@
         font-family="Georgia, serif"
         font-size="48"
         class="theme-text">
-        199
+        194
     </text>
 
     <text
