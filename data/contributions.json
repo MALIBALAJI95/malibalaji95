@@ -1840,12 +1840,12 @@
     {
       "date": "2026-12-16",
       "count": null,
-      "level": 0
+      "level": 1
     }
   ],
   "stats": {
     "days_recorded": 368,
-    "current_streak": 1,
+    "current_streak": 2,
     "longest_streak": 25,
     "best_day": null
   }
