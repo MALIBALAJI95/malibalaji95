@@ -1,42 +1,7 @@
 {
   "username": "malibalaji95",
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "days": [
-    {
-      "date": "2025-12-14",
-      "count": null,
-      "level": 1
-    },
-    {
-      "date": "2025-12-15",
-      "count": null,
-      "level": 1
-    },
-    {
-      "date": "2025-12-16",
-      "count": null,
-      "level": 1
-    },
-    {
-      "date": "2025-12-17",
-      "count": null,
-      "level": 1
-    },
-    {
-      "date": "2025-12-18",
-      "count": null,
-      "level": 1
-    },
-    {
-      "date": "2025-12-19",
-      "count": null,
-      "level": 0
-    },
-    {
-      "date": "2025-12-20",
-      "count": null,
-      "level": 1
-    },
     {
       "date": "2025-12-21",
       "count": null,
@@ -1855,12 +1820,17 @@
     {
       "date": "2026-12-19",
       "count": null,
+      "level": 1
+    },
+    {
+      "date": "2026-12-20",
+      "count": null,
       "level": 0
     }
   ],
   "stats": {
-    "days_recorded": 371,
-    "current_streak": 4,
+    "days_recorded": 365,
+    "current_streak": 5,
     "longest_streak": 25,
     "best_day": null
   }
